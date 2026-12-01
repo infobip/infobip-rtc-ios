@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "InfobipRTC",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS("15.0")],
     products: [
         .library(
             name: "InfobipRTC",
@@ -21,13 +21,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "InfobipRTC",
-            url: "https://rtc.cdn.infobip.com/ios/2/2.6.14/InfobipRTC.zip",
-            checksum: "833418400ec2dd21138ad685710ba93cf99500b61206f1cc9f11056c066e68dc"
+            url: "https://rtc.cdn.infobip.com/ios/2/2.6.15/InfobipRTC.zip",
+            checksum: "90a96494de335f2343f996eb1ee415c79e2257ca27a628c56aa3c63ad7261a1a"
         ),
         .binaryTarget(
             name: "InfobipRTCBroadcastExtension",
-            url: "https://rtc.cdn.infobip.com/ios/2/2.6.14/InfobipRTCBroadcastExtension.zip",
-            checksum: "1ab9ab766e0e358dcc6320e2a3e0e5d9c054f50225487007aadd567f1f215696"
+            url: "https://rtc.cdn.infobip.com/ios/2/2.6.15/InfobipRTCBroadcastExtension.zip",
+            checksum: "eaca2f5acbd5f82d5956fb8810755886192f9a4ac107e05808a2207795aacfa7"
         ),
         .binaryTarget(
             name: "IBWebRTC",

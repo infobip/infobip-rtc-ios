@@ -21,13 +21,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "InfobipRTC",
-            url: "https://rtc.cdn.infobip.com/ios/2/2.6.19/InfobipRTC.zip",
-            checksum: "33423bfdf28d15d051a507a73999ec29a1f76cddbf8bbfc0d6422f24a5685d2a"
+            url: "https://rtc.cdn.infobip.com/ios/2/2.6.20/InfobipRTC.zip",
+            checksum: "bbc7a7b9835ad1abf069348ec2a12cf522a6be533eb2ea938bc76662d5a55aa0"
         ),
         .binaryTarget(
             name: "InfobipRTCBroadcastExtension",
-            url: "https://rtc.cdn.infobip.com/ios/2/2.6.19/InfobipRTCBroadcastExtension.zip",
-            checksum: "1998198ce92bf156a78abec6c511036aabc8d162dcd67cb568ddc376786715a8"
+            url: "https://rtc.cdn.infobip.com/ios/2/2.6.20/InfobipRTCBroadcastExtension.zip",
+            checksum: "c43e5286148d044b88af0868b193d702a245c574f95821ae82b2cccfb198db7d"
         ),
         .binaryTarget(
             name: "IBWebRTC",
